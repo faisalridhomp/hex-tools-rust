@@ -1,0 +1,8 @@
+[package]
+name = "hex-tools-rust"
+version = "0.1.0"
+edition = "2021"
+description = "Zero-dependency hex encode/decode and XOR checksum CLI for files and stdin"
+license = "MIT"
+
+[dependencies]
